@@ -1,0 +1,6 @@
+Rust is fast and memory-safe.
+Rust empowers everyone to build reliable software.
+Safe, concurrent, and practical — that’s Rust.
+Ownership and borrowing are what make Rust unique.
+
+Hello world! Hello Rust!
